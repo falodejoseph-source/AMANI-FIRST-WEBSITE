@@ -1,0 +1,40 @@
+nav {
+  margin: 0;
+  padding: 0;
+  font-family: "Zen Dots", sans-serif;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #9a031e;
+}
+nav {
+  position: relative;
+  width: 542px;
+  height: 50px;
+  background-color: #ebebeb;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+nav a {
+  position: relative;
+  display: inline-block;
+  font-size: 18px;
+  color: #9a031e;
+  text-decoration: none;
+  padding: 0 10px;
+  transition: 0.5s case-in-out;
+}
+nav a:hover {
+  width: 50px;
+  height: 80%;
+  background-color: #59c3c3;
+  border-radius: 10px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
